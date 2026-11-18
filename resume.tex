@@ -1,0 +1,190 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%
+% Build: tectonic resume.tex && mv resume.pdf public/resume.pdf
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+% Ensure that generated pdf is machine readable/ATS parsable (pdfTeX only)
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Shariq Waseem} \\ \vspace{1pt}
+    \small +92-321-5848006 $|$ \href{mailto:shariqwaseem41@gmail.com}{\underline{shariqwaseem41@gmail.com}} $|$
+    \href{https://www.shariqwaseem.dev}{\underline{shariqwaseem.dev}} $|$
+    \href{https://linkedin.com/in/shariq-waseem}{\underline{linkedin.com/in/shariq-waseem}}
+\end{center}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Lead AI Applied Engineer}{Jan 2026 -- Present}
+      {Olo Space (Full-time)}{Finland (Remote)}
+      \resumeItemListStart
+        \resumeItem{Lead development of Ona, Olo's AI sound-selection and voice interface: prompt design, track taxonomy and metadata, user-signal profiling, and latency tuning}
+        \resumeItem{Benchmark LLM and speech-to-text options on latency and quality; use deterministic logic where it wins}
+        \resumeItem{Own the audio delivery pipeline: MP3-to-AAC migration, upload tooling, network-aware routing, offline storage}
+        \resumeItem{Ship the React Native app end to end: onboarding, Apple Watch app, notifications, and offline downloads}
+        \resumeItem{Instrument the product in PostHog and pipe app, Shopify, and RevenueCat events into Customer.io flows}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Contract Mobile Software Developer}{Jan 2023 -- Jan 2026}
+      {Olo Space}{Finland (Remote)}
+      \resumeItemListStart
+        \resumeItem{Maintained and enhanced the Olo Meditation App on the App Store and Google Play; managed the Webflow site}
+        \resumeItem{Integrated Firebase (Functions, Crashlytics, Analytics), Sentry, Klaviyo, Supabase, ElevenLabs, and Dub}
+        \resumeItem{Built an AI-powered meditation assistant using speech-to-text, LLM processing, and text-to-speech}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Full Stack Engineer}{Oct 2024 -- Sep 2025}
+      {Gamecheck}{Gibraltar (Remote)}
+      \resumeItemListStart
+        \resumeItem{Led full-stack development across web, mobile, and extension platforms (React, Next.js, Nest.js, MongoDB)}
+        \resumeItem{Migrated the core web server from Node.js to Nest.js, improving structure and maintainability}
+        \resumeItem{Built and deployed React Native iOS and Android apps with OTA updates and store releases}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Senior Software Developer I}{Jun 2022 -- Oct 2024}
+      {Creative Chaos (Foxtons UK)}{Karachi (Remote)}
+      \resumeItemListStart
+        \resumeItem{Delivered portals for landlords, tenants, and buyers using React.js and Next.js}
+        \resumeItem{Worked in a distributed team of 30+ engineers using GitLab CI/CD pipelines}
+        \resumeItem{Delivered near-perfect SEO and performance scores across Lighthouse and PageSpeed Insights}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {React Native / React.js Developer}{Jul 2020 -- May 2022}
+      {WEMTECH}{Islamabad, Pakistan}
+      \resumeItemListStart
+        \resumeItem{Built iOS and Android apps with React Native and high-performance web apps with React.js and Next.js}
+        \resumeItem{Developed scalable UI components and optimised application performance}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Paktec Electric} $|$ \emph{React.js, Next.js, Typesense, Firebase, Docker, VPS}}{2021}
+          \resumeItemListStart
+            \resumeItem{Built a revenue-generating e-commerce platform with Typesense search and a Firebase backend; self-hosted with Docker on a Hetzner VPS}
+            \resumeItem{Implemented full SEO, achieved top Lighthouse and PageSpeed scores, and reached 50k monthly unique visitors}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Adhan App} $|$ \emph{SwiftUI}}{2026}
+          \resumeItemListStart
+            \resumeItem{Built a native iOS Adhan alarm app using SwiftUI with strong support from agentic coding tools}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{AI}{: LLM APIs (OpenAI), prompt design, speech-to-text, text-to-speech (ElevenLabs), model evaluation} \\
+     \textbf{Languages}{: Proficient in JavaScript, TypeScript, and Python. Currently learning Go and Rust} \\
+     \textbf{Frontend}{: React.js, React Native, Next.js, SwiftUI, Expo} \\
+     \textbf{Backend}{: Node.js, Nest.js, REST \& GraphQL APIs, Firebase, Supabase} \\
+     \textbf{Databases}{: MongoDB, MySQL, PostgreSQL, Firebase, Algolia, Typesense} \\
+     \textbf{Tools}{: Git, GitLab CI/CD, Docker, Linux VPS setup, PostHog, Customer.io, Sentry, Jira, Socket.io, Stripe, Twilio} \\
+     \textbf{AI Coding Tools}{: Claude Code, Codex, Cursor, Antigravity}
+    }}
+ \end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {FAST NUCES}{Islamabad, Pakistan}
+      {Bachelor of Science in Computer Science}{Aug. 2016 -- May 2020}
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

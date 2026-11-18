@@ -3,6 +3,12 @@ export const contentData = [
     title: "Technical Skills",
     items: [
       {
+        title: "AI",
+        subTitle: "LLM APIs (OpenAI), prompt design, speech-to-text, text-to-speech (ElevenLabs), model evaluation",
+        date: "",
+        description: "",
+      },
+      {
         title: "Frontend",
         subTitle: "React.js, React Native, Next.js, Expo, Redux, Tailwind, Webflow",
         date: "",
@@ -39,11 +45,19 @@ export const contentData = [
     items: [
       {
         title:
+          "Lead AI Applied Engineer, [Olo Space](https://olo.app), Finland (Remote)",
+        subTitle: "LLMs, Speech-to-Text, React Native, PostHog, Customer.io",
+        date: "Jan 2026 - Present",
+        description:
+          "Lead development of Ona, Olo's AI sound-selection and voice interface: prompt design, track taxonomy and metadata, user-signal profiling, and latency tuning. Benchmark LLM and speech-to-text options on latency and quality, using deterministic logic where it wins. Own the audio delivery pipeline, including the MP3-to-AAC migration, upload tooling, network-aware routing, and offline storage. Ship the React Native app end to end: onboarding, Apple Watch app, notifications, and offline downloads. Instrument the product in PostHog and pipe app, Shopify, and RevenueCat events into Customer.io flows. [Website](https://olo.app).",
+      },
+      {
+        title:
           "Contract Mobile Software Developer, [Olo Space](https://olo.app), Finland (Remote)",
         subTitle: "React Native, Expo, Firebase, Webflow",
-        date: "Jan 2023 - Present",
+        date: "Jan 2023 - Jan 2026",
         description:
-          "Maintain and enhance the Olo Meditation App available on the Google Play Store and Apple App Store. Manage the Webflow website and use Firebase Cloud Functions, Crashlytics, and Analytics. Integrate third-party services including Heap, Sentry, Klaviyo, Supabase, ElevenLabs, and Dub; also self-host OpenClaw on a VPS. Built an AI-powered meditation assistant using speech-to-text, LLM processing, and text-to-speech. [Website](https://olo.app).",
+          "Maintained and enhanced the Olo Meditation App available on the Google Play Store and Apple App Store. Managed the Webflow website and used Firebase Cloud Functions, Crashlytics, and Analytics. Integrated third-party services including Heap, Sentry, Klaviyo, Supabase, ElevenLabs, and Dub; also self-hosted OpenClaw on a VPS. Built an AI-powered meditation assistant using speech-to-text, LLM processing, and text-to-speech.",
       },
       {
         title:

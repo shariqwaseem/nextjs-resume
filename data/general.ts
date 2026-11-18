@@ -1,10 +1,10 @@
 export const generalData = {
   name: "Shariq Waseem",
   avatar: "/public/me.webp",
-  jobTitle: "Full Stack Software Engineer",
+  jobTitle: "Lead AI Applied Engineer",
   website: "https://www.shariqwaseem.dev/",
   about: [
-    `Full Stack Software Engineer with 5+ years of experience delivering high-quality, scalable applications across web and mobile platforms.`,
+    `Lead AI Applied Engineer at Olo Space, building LLM- and voice-powered product features, with 6+ years of experience delivering high-quality, scalable applications across web and mobile platforms.`,
     `Skilled in React.js, React Native, Next.js, and Nest.js with proven success at Foxtons UK, Olo Space, and Gamecheck. Experienced in agile teams, API design, cloud services, and performance optimization.`,
   ],
   contacts: [
