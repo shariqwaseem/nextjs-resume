@@ -2,27 +2,20 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
-  scroll-behavior: smooth;
-  background: #f3f0e8;
+html,
+body {
+  background: #fff;
 }
 
 body {
-  background: #f3f0e8;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-::selection {
-  background: #d9907e;
-  color: #1d1d1a;
-}
-
-a,
-button {
-  transition-property: color, border-color;
-  transition-duration: 160ms;
+a {
+  transition: text-decoration-color 120ms;
 }
 
 :focus-visible {
-  outline: 2px solid #a6442e;
-  outline-offset: 4px;
+  outline: 2px solid #171717;
+  outline-offset: 2px;
 }

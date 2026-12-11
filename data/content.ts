@@ -57,7 +57,7 @@ export const contentData = [
         subTitle: "React Native, Expo, Firebase, Webflow",
         date: "Jan 2023 - Jan 2026",
         description:
-          "Maintained and enhanced the Olo Meditation App available on the Google Play Store and Apple App Store. Managed the Webflow website and used Firebase Cloud Functions, Crashlytics, and Analytics. Integrated third-party services including Heap, Sentry, Klaviyo, Supabase, ElevenLabs, and Dub; also self-hosted OpenClaw on a VPS. Built an AI-powered meditation assistant using speech-to-text, LLM processing, and text-to-speech.",
+          "Maintained and enhanced the Olo Meditation App available on the [Google Play Store](https://play.google.com/store/apps/details?id=com.olo.soma&pcampaignid=web_share) and [Apple App Store](https://apple.co/3YPKc4q). Managed the Webflow website and used Firebase Cloud Functions, Crashlytics, and Analytics. Integrated third-party services including Heap, Sentry, Klaviyo, Supabase, ElevenLabs, and Dub; also self-hosted OpenClaw on a VPS. Built an AI-powered meditation assistant using speech-to-text, LLM processing, and text-to-speech.",
       },
       {
         title:
